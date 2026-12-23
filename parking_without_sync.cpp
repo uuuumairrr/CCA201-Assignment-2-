@@ -1,4 +1,3 @@
-// g++ -std=c++20 -pthread parking_without_sync.cpp -o parking_unsync
 #include <chrono>
 #include <cstdlib>
 #include <ctime>
